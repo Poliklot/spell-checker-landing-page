@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mister T — Орфопроверка (Mac) · Приложение издателя</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#17233a;background:#fafbfd;font:17px/1.63 system-ui,-apple-system,sans-serif}
+main{width:min(100%,760px);margin:auto;padding:clamp(20px,5vw,56px) clamp(20px,4vw,36px) 72px}
+a{color:#144fa9;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #2563eb;outline-offset:4px;border-radius:3px}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px}
+h1,h2{line-height:1.16;letter-spacing:-.03em}
+h1{font-size:clamp(32px,5vw,44px);margin:26px 0 16px}
+h2{font-size:26px;margin:40px 0 14px}
+p{margin:0 0 16px}
+header{border-bottom:1px solid #ced8e7;padding-bottom:24px}
+header p{font-size:19px;color:#425675}
+footer{border-top:1px solid #ced8e7;margin-top:32px;padding-top:20px;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<a href="/">Орфопроверка</a>
+<h1>Mister T — Орфопроверка (Mac)</h1>
+<p>Личное приложение издателя для проверки замечаний Chrome Web Store и подготовки исправлений. Пользователям расширения подключать Gmail не нужно.</p>
+<nav aria-label="Разделы"><a href="#privacy">Конфиденциальность</a><a href="#terms">Условия использования</a><a href="#contact">Контакты</a></nav>
+</header>
+<section id="privacy">
+<h2>Конфиденциальность</h2>
+<p><strong>Доступ к Gmail.</strong> Google выдаёт разрешение на просмотр сообщений и настроек почты всего аккаунта издателя. Приложение сверяет адрес аккаунта, ищет письма от службы Chrome Web Store и проверяет заголовки служебного письма. Оно не отправляет, не изменяет и не удаляет почту.</p>
+<p><strong>Обработка отказа.</strong> После подтверждения отказа через API магазина приложение запрашивает подходящие письма о расширении. Оно проверяет отправителя, подпись, дату, идентификатор расширения и версию. Если проверка не удалась, издатель получает запрос на уточнение.</p>
+<p><strong>Передача данных.</strong> Для подготовки исправления и независимой проверки приложение передаёт моделям OpenAI через Codex выделенный текст замечания вместе с материалами задачи. Полное письмо, адрес почты и ключи Gmail в запросы к моделям не включаются. В личный Telegram издателя поступают уведомления о ходе выпуска. Приложение не использует почту для рекламы и не продаёт данные.</p>
+<p><strong>Хранение.</strong> На Mac в закрытой папке службы хранятся данные подключения. Полные письма обрабатываются в памяти. Текст замечания, техническая отметка об источнике и результаты работы остаются в истории проекта и его локальных резервных копиях до удаления владельцем.</p>
+<p><strong>Управление доступом.</strong> Издатель может отозвать разрешение в <a href="https://myaccount.google.com/connections">настройках Google</a>. Отзыв прекращает дальнейший доступ к ящику. Для удаления уже сохранённых материалов из истории и копий обратитесь к издателю.</p>
+<p>Использование и передача данных, полученных через API Google, регулируются <a href="https://developers.google.com/terms/api-services-user-data-policy">правилами Google API Services User Data Policy</a>, включая требования Limited Use.</p>
+</section>
+<section id="terms">
+<h2>Условия использования</h2>
+<p>Приложение предназначено для владельца издательского аккаунта Орфопроверки. Подключать можно только свой аккаунт. Доступ к почте сам по себе не даёт разрешения публиковать изменения.</p>
+<p>Издатель принимает каждую новую сборку. Для уже принятой и затем отклонённой версии разрешена повторная отправка узкого исправления после независимой проверки без новых функций и расширения прав. Решение о публикации принимает Google.</p>
+</section>
+<footer id="contact">Связь с издателем — <a href="mailto:support@orfoproverka.ru">support@orfoproverka.ru</a></footer>
+</main>
+</body>
+</html>
